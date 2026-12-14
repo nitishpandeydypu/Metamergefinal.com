@@ -59,9 +59,9 @@ const products = [
   {
     id: 7,
     name: "Google Map Extractor",
-    version: "V1.0.9",
+    version: "V2.0.1",
     image: "/Picture6.png",
-    link: "https://pub-4b46c92e74ba4724a0f1af6058235698.r2.dev/GMExtractorSetUp.msi",
+    link: "https://pub-4b46c92e74ba4724a0f1af6058235698.r2.dev/GMExtractorSetUp_2.0.1.msi",
     fileType: "MSI",
     description: "Lead extraction setup for Google Maps business data.",
   },
